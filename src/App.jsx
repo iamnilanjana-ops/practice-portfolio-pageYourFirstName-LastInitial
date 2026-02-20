@@ -1,5 +1,6 @@
-import FeedbackForm from "./components/FeedbackForm";
-import "./App.css"; // we will add styles here
+// App.jsx
+import FeedbackForm from "./components/FeedbackForm.jsx"; // explicitly include .jsx
+import "./App.css";
 
 function App() {
   return (
